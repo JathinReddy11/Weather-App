@@ -1,1 +1,52 @@
-<head><script defer src="main.js"></script></head>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+  <script defer src="main.js"></script></head>
+  <body>
+    <div class="title"><h1>Weather App</h1></div>
+    <div class="search">
+      <input type="text" name="city" placeholder="Enter the city" />
+      <button>Search</button>
+    </div>
+    <div class="container">
+      <div class="today_weather">
+        <div class="main_info">
+          <div class="temperature">
+            <h2 class="date"></h2>
+            <h1 class="temp_now"></h1>
+          </div>
+          <div class="img"><img src="#" alt="Cloudy" /></div>
+          <div class="condition">
+            <h2></h2>
+            <h3></h3>
+          </div>
+        </div>
+        <div class="other_info">
+          <div>
+            <p>Feels like</p>
+            <p class="feels"></p>
+          </div>
+          <div>
+            <p>Humidity</p>
+            <p class="humidity"></p>
+          </div>
+          <div>
+            <p>Visibility</p>
+            <p class="visibility"></p>
+          </div>
+          <div>
+            <p>Wind speed</p>
+            <p class="wind_speed"></p>
+          </div>
+          <div>
+            <p>UV Index</p>
+            <p class="uv_index"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
